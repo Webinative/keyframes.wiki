@@ -4,7 +4,7 @@ Keyframes is a task management app for video producers (editors) to help them ma
 
 ## Todo
 
-- [ ] User stories
+- [ ] [[User stories|User-stories]]
 - [ ] Prototype using low-fidelity wireframes
 - [ ] High-fidelity UI design
 - [ ] Architecture design (including DB schemas)
