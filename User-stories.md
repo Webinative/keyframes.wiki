@@ -1,6 +1,6 @@
 This app primarily serves video editors (creators) to help them manage their workflows and client approvals from a single window.
 
-Here is the high-level process involved in creating informational videos.
+Here are the high-level steps involved in the video creation process.
 
 1. The client shares the script for the video in text format.
 1. The video editor submits an audio recording of the script (the voice overlay).
