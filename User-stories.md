@@ -1,3 +1,18 @@
+This app primarily serves video editors (creators) to help them manage their workflows and client approvals from a single window.
+
+Here is the high-level process involved in creating informational videos.
+
+1. The client shares the script for the video in text format.
+1. The video editor submits an audio recording of the script (the voice overlay)
+1. The client then reviews the tone, pauses, duration of the AV and approves or asks for changes.
+1. Upon approval, the video editor starts storyboarding the key moments in the video and submits images with detailed description.
+1. Then client then reviews the visuals, style, composition, etc. and provides their approval or ask for changes.
+1. Upon approval, the video editor starts creating the video (animations, transitions, etc) and submits a low-resolution version of the video.
+1. The client then reviews the video and can approve or ask for changes.
+1. Upon approval, the video editor submits the high-resolution video.
+
+The video editor could be working on multiple videos for one or more clients.
+
 ### Roles
 
 1. Site admin
