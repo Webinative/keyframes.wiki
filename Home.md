@@ -4,8 +4,8 @@ Keyframes is a task management app for video producers (editors) to help them ma
 
 ## Todo
 
-- [ ] [[User stories|User-stories]]
-- [ ] [UI Style guide](https://www.figma.com/design/agu5qkDaTBB2V65PEyS1zR/Keyframes-Web-App?node-id=0-1&t=gORJQI03HZ2REnFt-1)
+- [ ] [[User stories|User-stories]] (In progress)
+- [ ] [UI Style guide](https://www.figma.com/design/agu5qkDaTBB2V65PEyS1zR/Keyframes-Web-App?node-id=0-1&t=gORJQI03HZ2REnFt-1) (In progress)
 - [ ] High-fidelity UI design
 - [ ] Architecture design (including DB schemas)
 - [ ] Project setup
