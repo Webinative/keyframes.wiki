@@ -19,25 +19,33 @@ The video editor could be working on multiple videos for one or more clients.
 1. Video editor
 1. Client
 
-#### As a Video Editor
+### 1. Video Editor
 
-1. I can create a project/board to manage workflows for that project.
-1. I can invite one or more clients to be part of the project.
-1. I can invite one or more video editors to be part of the project.
-1. I can create a [[ticket|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
-1. I can browse through tickets in my project.
-1. I can assign a ticket to myself or other video editors in the project.
-1. I can progress the ticket through multiple predefined states such as "In Progress", "Awaiting Approval", etc.
-1. I can add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
-1. I can upload images and videos in tickets.
-1. I can switch between tickets and projects seamlessly.
+As a Video Editor, I can
 
-#### As a Client
+Story ID | Story
+--- | ---
+1.1 | create a project/board to manage workflows for that project.
+1.2 | invite one or more clients to be part of the project.
+1.3 | invite one or more video editors to be part of the project.
+1.4 | create a [[ticket\|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
+1.5 | browse through tickets in my project.
+1.6 | assign a ticket to myself or other video editors in the project.
+1.7 | progress the ticket through multiple predefined states such as "In Progress", "Awaiting Approval", etc.
+1.8 | add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
+1.9 | upload images and videos in tickets.
+1.10 | switch between tickets and projects seamlessly.
 
-1. I can join one or more projects through an invitation link from video editors.
-1. I can create a [[ticket|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
-1. I can browse through tickets in projects.
-1. I can approve/reject changes proposed by the video editor.
-1. I can add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
-1. I can upload images in tickets.
-1. I can switch between tickets and projects seamlessly.
+### 2. Client
+
+As a Client, I can
+
+Story ID | Story
+--- | ---
+2.1 | join one or more projects through an invitation link from video editors.
+2.2 | create a [[ticket\|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
+2.3 | browse through tickets in projects.
+2.4 | approve/reject changes proposed by the video editor.
+2.5 | add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
+2.6 | upload images in tickets.
+2.7 | switch between tickets and projects seamlessly.
