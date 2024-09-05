@@ -31,10 +31,13 @@ Story ID | Story
 1.4 | create a [[ticket\|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
 1.5 | browse through tickets in my project.
 1.6 | assign a ticket to myself or other video editors in the project.
-1.7 | progress the ticket through multiple predefined states such as "In Progress", "Awaiting Approval", etc.
+1.7 | progress the ticket through multiple predefined states.
 1.8 | add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
 1.9 | upload images and videos in tickets.
-1.10 | switch between tickets and projects seamlessly.
+1.10 | request a **review** for a comment or an attachment (image, audio, video or pdf)
+1.11 | set a **time limit** (max 30 days) when asking for a review (1.10). If the client fails to respond within the time limit, the content is deemed approved.
+1.11 | receive email notifications about review decisions (accepted/changes requested).
+1.11 | switch between tickets and projects seamlessly.
 
 ### 2. Client
 
@@ -45,7 +48,8 @@ Story ID | Story
 2.1 | join one or more projects through an invitation link from video editors.
 2.2 | create a [[ticket\|Ticket flow]] (to create a new video) by specifying the necessary attributes - title, content (script), preferred duration (in minutes/seconds) and due-date.
 2.3 | browse through tickets in projects.
-2.4 | approve/reject changes proposed by the video editor.
-2.5 | add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
-2.6 | upload images in tickets.
-2.7 | switch between tickets and projects seamlessly.
+2.4 | receive email notifications about review requests.
+2.5 | act on reviews requested by the video editor (approve or ask for changes).
+2.6 | add comments/queries in a ticket so that I can communicate with all stakeholders from within the ticket.
+2.7 | upload images in tickets.
+2.8 | switch between tickets and projects seamlessly.
